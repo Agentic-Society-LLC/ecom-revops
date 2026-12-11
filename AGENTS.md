@@ -24,6 +24,7 @@ Read `CI-STANDARD.md` at the repository root before you push code or change anyt
   `refs/archive/branches/<name>` and deletes inactive branches; the release gate refuses a release push while merged branches linger.
 - Clean up before you stop (CI104): merge or close your own pull request and let its branch be deleted; never leave a branch you made
   without an open PR. Unmerged work is never deleted automatically; the daily sweep lists anything idle 3 days for the morning fixer.
+- Open the pull request when you push (CI105): when you push a branch, open its pull request in the same turn without asking.
 - Push once when ready, batch merges, test only what you touch, and put a cost line (Actions minutes, API calls, model) in every report.
 - `CI-STANDARD.md` and the files under `.github/ci-standard/` (except `config.json`) are byte copies from `rbediner/automation-estate`.
   Do not edit them here; change the canonical copy there and the installer opens the pull requests.
