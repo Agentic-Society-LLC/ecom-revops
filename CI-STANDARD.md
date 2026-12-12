@@ -91,6 +91,7 @@ estate, `main` was pushed 24 to 97 times per repository and the same check ran o
 | CI102 | Batch tool calls: read and write several files per call, run one command that does the whole step. | Every call is model usage Roman pays for. |
 | CI103 | Push once when ready; batch merges to the default branch (graph, ticket and doc touch-ups ride in the pull request they belong to). | One session pushed 234 times in three days to one pull request. |
 | CI104 | Clean up before you stop: merge or close your own pull request and let its branch be deleted; never leave a branch you made without an open PR. Unmerged work is never deleted automatically; the daily sweep lists anything idle 3 days for the morning fixer. | Roman, 2026-11-11: "Don't leave me with loose branches, and don't leave me with loose PRs." Never auto-closed or auto-deleted: the forgotten branch may be someone's live session. |
+| CI105 | When you push a branch, open its pull request in the same turn without asking. | Roman, 2026-12-03: agents open their own pull requests and may merge their own. A pushed branch with no pull request is the loose end CI104 forbids. |
 
 Also expected, not lintable: **test only what you touch** (change-based selection; `NC-Courage` `scripts/qa/gates-for.py` and
 Sunset Grove `scripts/select_tests.py` are the patterns), **look before you build** (search the repo for a tool that exists),
